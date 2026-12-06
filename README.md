@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:4c1d95,100:7c3aed&height=130&section=header&text=Zeynep%20Uyan&fontSize=38&fontColor=ffffff&fontAlignY=42&animation=fadeIn&desc=Full%20Stack%20Developer%20%E2%80%A2%20CS%20Student%20%E2%80%A2%20Warsaw&descSize=14&descAlignY=66&descColor=e9d5ff" alt="Zeynep Uyan Header" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1e1b4b,50:4c1d95,100:7c3aed&height=130&section=header&text=Zeynep%20Uyan&fontSize=38&fontColor=ffffff&fontAlignY=42&animation=fadeIn&desc=Full%20Stack%20%26%20Mobile%20Developer%20%E2%80%A2%20Warsaw&descSize=14&descAlignY=66&descColor=e9d5ff" alt="Zeynep Uyan Header" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=560&height=26&lines=Full+Stack+Software+Developer+%40+Udemig;Computer+Science+Student+%40+Vistula+University;Technical+Workshop+Organizer+%26+Hackathon+Builder" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=15&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=560&height=26&lines=Full+Stack+%26+Mobile+Developer+%40+Udemig;Building+Scalable+Web+%26+Cross-Platform+Apps;Technical+Workshop+Organizer+%26+Hackathon+Builder" alt="Typing SVG" />
 </p>
 
 <p align="center">
@@ -12,7 +12,7 @@
   <img src="https://komarev.com/ghpvc/?username=ZeynepUyan&style=flat-square&color=7c3aed&label=PROFILE+VIEWS" alt="Profile Views" />
 </p>
 
-- 💻 **Currently:** Full Stack Software Developer @ **Udemig Company** · Computer Science Student @ **Vistula University** (Warsaw)
+- 💻 **Currently:** Full Stack Software Developer @ **Udemig Company**
 - ⚡ **Core Stack:** JavaScript (ES6+), TypeScript, React, React Native, Node.js, Express
 - 🌱 **Exploring:** Java, Python, Big Data Management & Cloud Technologies
 - 🏆 **Highlights:** Technical Workshop Organizer & Facilitator · **UNESCO Youth Hackathon 2026** & **Perspektywy Women in Tech Summit (2026)**
